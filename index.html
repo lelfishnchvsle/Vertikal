@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вертикаль — Промышленный альпинизм и высотные работы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sansation:wght@400;700&family=Play:wght@400;700&family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/Favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ═══════════════ ХЭДЕР ═══════════════ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">Вертикаль</a>
+      <nav class="header__nav">
+        <a href="#services">Услуги</a>
+        <a href="#about">О компании</a>
+        <a href="#portfolio">Наши работы</a>
+        <a href="#letters">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#form" class="btn btn-orange header__cta-btn">Получить расчёт</a>
+      <button class="header__burger" id="headerBurger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- МОБИЛЬНОЕ МЕНЮ -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileNavClose" aria-label="Закрыть">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <nav class="mobile-nav__links">
+      <a href="#services" class="mobile-nav__link">Услуги</a>
+      <a href="#about" class="mobile-nav__link">О компании</a>
+      <a href="#portfolio" class="mobile-nav__link">Наши работы</a>
+      <a href="#letters" class="mobile-nav__link">Отзывы</a>
+      <a href="#contacts" class="mobile-nav__link">Контакты</a>
+    </nav>
+    <a href="#form" class="btn btn-orange mobile-nav__cta">Получить расчёт</a>
+  </div>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">Высотные работы<br><em>любой сложности</em></h1>
+      <p class="hero__sub">Мойка фасадов, герметизация швов, монтаж конструкций и ремонт на высоте. Работаем с жилыми домами, офисными и промышленными объектами.</p>
+      <a href="#form" class="btn btn-orange hero__cta">Получить расчёт стоимости</a>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-num">15<sup>+</sup></div>
+          <div class="hero__stat-label">лет на рынке</div>
+        </div>
+        <div class="hero__sep"></div>
+        <div class="hero__stat">
+          <div class="hero__stat-num">1000<sup>+</sup></div>
+          <div class="hero__stat-label">объектов выполнено</div>
+        </div>
+        <div class="hero__sep"></div>
+        <div class="hero__stat">
+          <div class="hero__stat-num">100<sup>%</sup></div>
+          <div class="hero__stat-label">гарантия качества</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ УСЛУГИ ═══════════════ -->
+  <section class="section section--bg" id="services">
+    <div class="container">
+      <div class="sec-header">
+        <div>
+          <h2 class="sec-title">Наши <em>услуги</em></h2>
+          <p class="sec-sub">Выполняем все виды высотных работ с применением профессионального снаряжения и строгим соблюдением норм безопасности</p>
+        </div>
+        <div class="services__actions">
+          <button class="btn btn-outline">Все услуги</button>
+          <a href="#form" class="btn btn-orange" style="height:58px;width:197px;">Получить расчёт</a>
+        </div>
+      </div>
+      <div class="services__grid">
+
+        <!-- 1 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16v16H4z M9 4v16 M4 9h16"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Мойка фасадов и остекления</div>
+          <div class="svc-card__text">Профессиональная очистка фасадов, витражей и окон зданий любой высоты с применением промышленного альпинизма</div>
+        </div>
+
+        <!-- 2 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Герметизация межпанельных швов</div>
+          <div class="svc-card__text">Ремонт и герметизация швов панельных и монолитных домов для защиты от влаги, сквозняков и теплопотерь</div>
+        </div>
+
+        <!-- 3 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="15" rx="2"/>
+              <path d="M17 7V5a2 2 0 00-4 0v2M8 7V5a2 2 0 014 0"/>
+              <path d="M12 12v5M9.5 14.5l2.5-2.5 2.5 2.5"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Покраска и ремонт фасадов</div>
+          <div class="svc-card__text">Покраска, штукатурка и восстановление повреждённых участков фасадов без строительных лесов</div>
+        </div>
+
+        <!-- 4 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Монтаж конструкций на высоте</div>
+          <div class="svc-card__text">Установка вывесок, баннеров, осветительного оборудования и систем безопасности на высотных объектах</div>
+        </div>
+
+        <!-- 5 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Обследование и дефектоскопия</div>
+          <div class="svc-card__text">Технический осмотр фасадов, кровель, дымоходов с составлением дефектной ведомости и рекомендациями</div>
+        </div>
+
+        <!-- 6 -->
+        <div class="svc-card">
+          <div class="svc-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <div class="svc-card__title">Демонтажные работы</div>
+          <div class="svc-card__text">Демонтаж рекламных конструкций, элементов кровли и фасада с соблюдением техники безопасности</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ О КОМПАНИИ ═══════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__inner">
+
+        <!-- Левая колонка: фото -->
+        <div class="about__photo-wrap">
+          <div class="about__accent"></div>
+          <img class="about__photo" src="images/about.jpeg" alt="Промышленный альпинизм — работа на высоте">
+          <div class="about__stats-bar">
+            <div class="about__stat">
+              <div class="about__stat-num">15+</div>
+              <div class="about__stat-lbl">лет опыта</div>
+            </div>
+            <div class="about__stat-sep"></div>
+            <div class="about__stat">
+              <div class="about__stat-num">120</div>
+              <div class="about__stat-lbl">сотрудников</div>
+            </div>
+            <div class="about__stat-sep"></div>
+            <div class="about__stat">
+              <div class="about__stat-num">1000+</div>
+              <div class="about__stat-lbl">объектов</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая колонка: текст -->
+        <div class="about__right">
+          <h2 class="sec-title">Надежность,<br>подтвержденная делом</h2>
+          <p class="about__text">Компания «Вертикаль» — надёжный партнёр в сфере высотных работ в Казани и Татарстане. Более 15 лет мы обеспечиваем безопасное и качественное выполнение работ на высоте для жилых домов, бизнес-центров и промышленных предприятий.</p>
+          <p class="about__text">Наши специалисты прошли профессиональную подготовку и аттестацию, работают с сертифицированным оборудованием европейского производства. Мы строго соблюдаем все нормы охраны труда и несём ответственность за результат.</p>
+          <ul class="about__list">
+            <li class="about__item">
+              <div class="about__check">
+                <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Лицензированные промышленные альпинисты с допуском СРО
+            </li>
+            <li class="about__item">
+              <div class="about__check">
+                <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Профессиональное снаряжение сертифицированных производителей
+            </li>
+            <li class="about__item">
+              <div class="about__check">
+                <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Гарантия качества на все выполненные работы
+            </li>
+            <li class="about__item">
+              <div class="about__check">
+                <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Бесплатный выезд и оценка стоимости работ
+            </li>
+          </ul>
+          <a href="#form" class="btn btn-orange about__cta">Рассчитать стоимость</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ НАШИ РАБОТЫ ═══════════════ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="sec-header" style="margin-bottom:48px;">
+        <div>
+          <h2 class="sec-title">Наши <em>работы</em></h2>
+          <p class="sec-sub">Реализованные проекты на жилых, коммерческих и промышленных объектах Казани и Татарстана</p>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio__slider-wrap">
+      <div class="portfolio__track" id="portfolioTrack">
+        <div class="portfolio__item">
+          <img src="images/portfolio-1.jpeg" alt="Ремонт фасада">
+          <div class="portfolio__item__overlay"></div>
+          <div class="portfolio__item__label">
+            Ремонт и покраска фасада
+            <span>ЖК «Парковый», г. Казань</span>
+          </div>
+        </div>
+        <div class="portfolio__item">
+          <img src="images/portfolio-2.jpeg" alt="Герметизация швов">
+          <div class="portfolio__item__overlay"></div>
+          <div class="portfolio__item__label">
+            Герметизация межпанельных швов
+            <span>БЦ «Гранд», г. Казань</span>
+          </div>
+        </div>
+        <div class="portfolio__item">
+          <img src="images/portfolio-3.jpeg" alt="Монтаж конструкций">
+          <div class="portfolio__item__overlay"></div>
+          <div class="portfolio__item__label">
+            Монтаж конструкций на высоте
+            <span>Промышленный объект АО «ТехПром»</span>
+          </div>
+        </div>
+      </div>
+      <button class="portfolio__arrow portfolio__arrow--prev" id="portfolioPrev" aria-label="Назад">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="portfolio__arrow portfolio__arrow--next" id="portfolioNext" aria-label="Вперёд">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="portfolio__nav-dots" id="portfolioNavDots">
+        <button class="portfolio__nav-dot active"></button>
+        <button class="portfolio__nav-dot"></button>
+        <button class="portfolio__nav-dot"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ БЛАГОДАРСТВЕННЫЕ ПИСЬМА ═══════════════ -->
+  <section class="letters" id="letters">
+    <div class="container">
+      <div class="sec-header" style="margin-bottom:40px;padding-top:8px;">
+        <div>
+          <h2 class="sec-title">Благодарственные <em>письма</em></h2>
+          <p class="sec-sub">Рекомендации от наших клиентов — жилых комплексов, бизнес-центров и промышленных предприятий</p>
+        </div>
+      </div>
+      <div class="letters__grid">
+        <div class="letters__item">
+          <img src="images/letter-1.png" alt="Благодарственное письмо ООО СтройИнвест">
+        </div>
+        <div class="letters__item">
+          <img src="images/letter-2.png" alt="Благодарственное письмо ОЦ Гранд">
+        </div>
+        <div class="letters__item">
+          <img src="images/letter-3.png" alt="Благодарственное письмо АО ТехПром">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ КВИЗ-КАЛЬКУЛЯТОР ═══════════════ -->
+  <section class="form-sec" id="form">
+    <div class="form-sec__bg"></div>
+    <div class="form-sec__ov"></div>
+    <div class="quiz-card" id="quizCard">
+      <div class="quiz-progress" id="quizProgress">
+        <span class="quiz-progress__label" id="quizStepLabel">Шаг&nbsp;1&nbsp;из&nbsp;5</span>
+        <div class="quiz-progress__bar">
+          <div class="quiz-progress__fill" id="quizFill"></div>
+        </div>
+      </div>
+      <div id="quizBody"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ КОНТАКТЫ ═══════════════ -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <div class="contacts__inner">
+
+        <div class="contacts__left">
+          <h2 class="contacts__title">Контакты</h2>
+
+          <div class="contacts__row">
+            <div class="contacts__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contacts__row-lbl">Адрес</div>
+              <div class="contacts__row-val">г. Казань, ул. Салиха Сайдашева</div>
+            </div>
+          </div>
+
+          <div class="contacts__row">
+            <div class="contacts__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contacts__row-lbl">Телефон</div>
+              <div class="contacts__row-val"><a href="tel:+78432000000">+7 (843) 200-00-00</a></div>
+            </div>
+          </div>
+
+          <div class="contacts__row">
+            <div class="contacts__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contacts__row-lbl">Email</div>
+              <div class="contacts__row-val"><a href="mailto:info@vertikal-kazan.ru">info@vertikal-kazan.ru</a></div>
+            </div>
+          </div>
+
+          <div class="contacts__row">
+            <div class="contacts__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#E85D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contacts__row-lbl">Время работы</div>
+              <div class="contacts__row-val">Пн–Пт: 9:00–18:00 · Сб: 10:00–15:00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contacts__map">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%2C+%D1%83%D0%BB.+%D0%A1%D0%B0%D0%BB%D0%B8%D1%85%D0%B0+%D0%A1%D0%B0%D0%B9%D0%B4%D0%B0%D1%88%D0%B5%D0%B2%D0%B0%2C+12&z=16"
+            width="100%" height="100%" frameborder="0"
+            allowfullscreen title="Карта: г. Казань, ул. Салиха Сайдашева, 12">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ФУТЕР ═══════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#" class="footer__logo">ВЕРТИКАЛЬ</a>
+      <nav class="footer__nav">
+        <a href="#services">Услуги</a>
+        <a href="#about">О компании</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#letters">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__copy">© 2024 ВЕРТИКАЛЬ. Все права защищены.</div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Выбор типа объекта в форме
+    const types = document.querySelectorAll('.form-type');
+    const dots  = document.querySelectorAll('.form-dot');
+    types.forEach((t, i) => {
+      t.addEventListener('click', () => {
+        types.forEach(x => x.classList.remove('active'));
+        dots.forEach(x => x.classList.remove('active'));
+        t.classList.add('active');
+        dots[i].classList.add('active');
+      });
+    });
+
+    // ── Маска телефона
+    const phone = document.getElementById('phoneInput');
+    if (phone) {
+      phone.addEventListener('input', e => {
+        let v = e.target.value.replace(/\D/g, '');
+        if (v.startsWith('7') || v.startsWith('8')) v = v.slice(1);
+        let f = '+7';
+        if (v.length > 0) f += ' (' + v.slice(0, 3);
+        if (v.length >= 3) f += ') ' + v.slice(3, 6);
+        if (v.length >= 6) f += '-' + v.slice(6, 8);
+        if (v.length >= 8) f += '-' + v.slice(8, 10);
+        e.target.value = f;
+      });
+    }
+
+    // ── Отправка формы
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Отправлено!';
+      btn.style.background = '#2a7a2a';
+      setTimeout(() => {
+        btn.textContent = 'Получить расчёт';
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+
+    // ── Слайдер «Наши работы»
+    (function () {
+      const track    = document.getElementById('portfolioTrack');
+      const prevBtn  = document.getElementById('portfolioPrev');
+      const nextBtn  = document.getElementById('portfolioNext');
+      const dots     = document.querySelectorAll('.portfolio__nav-dot');
+      const total    = dots.length;
+      let cur        = 0;
+
+      function go(n) {
+        cur = (n + total) % total;
+        track.style.transform = 'translateX(-' + (cur * 100) + '%)';
+        dots.forEach((d, i) => d.classList.toggle('active', i === cur));
+      }
+
+      prevBtn.addEventListener('click', () => go(cur - 1));
+      nextBtn.addEventListener('click', () => go(cur + 1));
+      dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+
+      // Свайп на тачскрине
+      let startX = 0;
+      track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener('touchend',   e => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) go(dx < 0 ? cur + 1 : cur - 1);
+      });
+    })();
+
+    // ── Плавный скролл
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id === '#') return;
+        const el = document.querySelector(id);
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    // ── Подсветка активного пункта меню при скролле
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.header__nav a');
+    const header   = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY + 120;
+      // тень хэдера при скролле
+      header.classList.toggle('scrolled', window.scrollY > 20);
+      sections.forEach(sec => {
+        if (y >= sec.offsetTop && y < sec.offsetTop + sec.offsetHeight) {
+          navLinks.forEach(a => {
+            a.style.color = a.getAttribute('href') === '#' + sec.id
+              ? '#fff' : 'rgba(255,255,255,.75)';
+          });
+        }
+      });
+    });
+
+    // ── Мобильное меню (бургер)
+    const burger    = document.getElementById('headerBurger');
+    const mobileNav = document.getElementById('mobileNav');
+    const closeNav  = document.getElementById('mobileNavClose');
+
+    function openMobileNav() {
+      burger.classList.add('open');
+      mobileNav.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileNav() {
+      burger.classList.remove('open');
+      mobileNav.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    burger.addEventListener('click', openMobileNav);
+    closeNav.addEventListener('click', closeMobileNav);
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileNav));
+
+    // ── Scroll-reveal для карточек и строк
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach((e, idx) => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = (e.target.dataset.delay || 0) + 'ms';
+          e.target.classList.add('revealed');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.svc-card').forEach((el, i) => {
+      el.classList.add('reveal-el');
+      el.dataset.delay = (i % 3) * 80;
+      revealObserver.observe(el);
+    });
+    document.querySelectorAll('.about__item, .contacts__row, .letters__item').forEach((el, i) => {
+      el.classList.add('reveal-el');
+      el.dataset.delay = i * 60;
+      revealObserver.observe(el);
+    });
+  </script>
+
+  <script>
+  /* ═══════════════ КВИЗ-КАЛЬКУЛЯТОР ═══════════════ */
+  (function () {
+    'use strict';
+
+    /* ─── Хелпер SVG ─── */
+    function svg(d) {
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
+    }
+
+    /* ─── ДАННЫЕ КВИЗА ─── */
+    var STEPS = [
+      {
+        q: 'Какой тип объекта?',
+        grid: 3,
+        opts: [
+          { label: 'Жилой дом',          ico: svg('<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>') },
+          { label: 'Бизнес-центр',        ico: svg('<rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 2v20M15 2v20M4 8h16M4 14h16"/>') },
+          { label: 'Промышленный объект', ico: svg('<path d="M2 20h20M4 20V9l5 3V9l5 3V9l4 2v11"/><rect x="9" y="15" width="6" height="5"/>') },
+        ]
+      },
+      {
+        q: 'Какой вид работ вас интересует?',
+        grid: 6,
+        opts: [
+          { label: 'Мойка фасадов',       ico: svg('<path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>') },
+          { label: 'Герметизация швов',    ico: svg('<rect x="2" y="3" width="8" height="18" rx="1"/><rect x="14" y="3" width="8" height="18" rx="1"/><path d="M10 8h4M10 12h4M10 16h4"/>') },
+          { label: 'Покраска фасадов',     ico: svg('<rect x="3" y="3" width="18" height="6" rx="2"/><path d="M12 9v3"/><rect x="10" y="12" width="4" height="9" rx="1"/>') },
+          { label: 'Монтаж конструкций',   ico: svg('<path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>') },
+          { label: 'Обследование',         ico: svg('<circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>') },
+          { label: 'Демонтаж',            ico: svg('<polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/>') },
+        ]
+      },
+      {
+        q: 'Этажность здания',
+        grid: 4,
+        opts: [
+          { label: 'До 5 этажей',         ico: svg('<rect x="2" y="14" width="20" height="8"/><rect x="5" y="8" width="14" height="6"/>') },
+          { label: '6–10 этажей',         ico: svg('<rect x="2" y="9" width="20" height="13"/><rect x="7" y="5" width="10" height="4"/>') },
+          { label: '11–20 этажей',        ico: svg('<rect x="4" y="4" width="16" height="18"/><path d="M4 9h16M4 14h16M4 19h16M10 4v18M14 4v18"/>') },
+          { label: 'Более 20 этажей',     ico: svg('<rect x="7" y="2" width="10" height="20"/><rect x="2" y="10" width="5" height="12"/><rect x="17" y="10" width="5" height="12"/>') },
+        ]
+      },
+      {
+        q: 'Примерная площадь работ',
+        grid: 4,
+        opts: [
+          { label: 'До 100 м²',           ico: svg('<rect x="8" y="8" width="8" height="8"/>') },
+          { label: '100–500 м²',          ico: svg('<rect x="4" y="4" width="16" height="16"/>') },
+          { label: '500–1000 м²',         ico: svg('<rect x="2" y="2" width="20" height="20"/><path d="M2 9h20M2 15h20M9 2v20M15 2v20"/>') },
+          { label: 'Более 1000 м²',       ico: svg('<rect x="2" y="2" width="20" height="20"/><path d="M2 8h20M2 13h20M2 18h20M8 2v20M13 2v20M18 2v20"/>') },
+        ]
+      },
+      {
+        q: 'Когда планируете начать работы?',
+        grid: 3,
+        opts: [
+          { label: 'В течение месяца',    ico: svg('<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/>') },
+          { label: '2–3 недели',          ico: svg('<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/><polyline points="12,14 12,17 14,18"/>') },
+          { label: 'Срочно — до недели',  ico: svg('<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>') },
+        ]
+      },
+    ];
+
+    /* ─── ЦЕНОВАЯ ЛОГИКА ─── */
+    // Базовая цена за м² [min, max] по типу работ (индекс = ответ шага 1)
+    var BASE  = [[80,120],[270,430],[170,290],[380,650],[110,190],[190,320]];
+    var AREA  = [75, 300, 750, 1500];     // м² по выбору (шаг 3)
+    var HMULT = [1.0, 1.2, 1.45, 1.7];   // коэфф. этажности (шаг 2)
+    var UMULT = [1.0, 1.15, 1.35];        // коэфф. срочности (шаг 4)
+
+    function calcPrice(ans) {
+      var b = BASE[ans[1]], a = AREA[ans[3]], h = HMULT[ans[2]], u = UMULT[ans[4]];
+      var r = function(v) { return Math.round(v * a * h * u / 1000) * 1000; };
+      return { min: r(b[0]), max: r(b[1]) };
+    }
+    function fmt(n) { return n.toLocaleString('ru-RU') + '\u00a0₽'; }
+
+    /* ─── СОСТОЯНИЕ ─── */
+    var step = 0, answers = [];
+    var TOTAL = STEPS.length;
+
+    /* ─── DOM ─── */
+    var $body  = document.getElementById('quizBody');
+    var $fill  = document.getElementById('quizFill');
+    var $label = document.getElementById('quizStepLabel');
+    var $prog  = document.getElementById('quizProgress');
+
+    /* ─── РЕНДЕР ШАГА ─── */
+    function render() {
+      var pct = Math.round((step / TOTAL) * 100);
+      $fill.style.width = pct + '%';
+      $label.textContent = 'Шаг\u00a0' + (step + 1) + '\u00a0из\u00a0' + TOTAL;
+
+      var s = STEPS[step];
+      var colCls = 'quiz-opts--' + s.grid;
+      var hasAns = answers[step] !== undefined;
+
+      var optsHtml = s.opts.map(function(o, i) {
+        var sel = answers[step] === i ? ' selected' : '';
+        return '<button class="quiz-opt' + sel + '" data-i="' + i + '" type="button">' +
+               '<span class="quiz-opt__icon">' + o.ico + '</span>' +
+               '<span class="quiz-opt__label">' + o.label + '</span>' +
+               '</button>';
+      }).join('');
+
+      var backBtn = step > 0
+        ? '<button class="quiz-back" id="qBack" type="button">&#8592; Назад</button>'
+        : '<span></span>';
+
+      $body.innerHTML =
+        '<h3 class="quiz-question">' + s.q + '</h3>' +
+        '<div class="quiz-opts ' + colCls + '">' + optsHtml + '</div>' +
+        '<div class="quiz-nav">' + backBtn +
+          '<button class="quiz-next' + (hasAns ? ' quiz-next--on' : '') + '" id="qNext" type="button"' + (hasAns ? '' : ' disabled') + '>' +
+            'Далее &#8594;' +
+          '</button>' +
+        '</div>';
+
+      // Выбор варианта
+      Array.prototype.forEach.call($body.querySelectorAll('.quiz-opt'), function(btn) {
+        btn.addEventListener('click', function() {
+          Array.prototype.forEach.call($body.querySelectorAll('.quiz-opt'), function(b) { b.classList.remove('selected'); });
+          btn.classList.add('selected');
+          answers[step] = parseInt(btn.getAttribute('data-i'), 10);
+          var nxt = document.getElementById('qNext');
+          nxt.disabled = false;
+          nxt.classList.add('quiz-next--on');
+        });
+      });
+
+      // Далее
+      document.getElementById('qNext').addEventListener('click', function() {
+        if (answers[step] === undefined) return;
+        transit(step + 1 >= TOTAL ? 'result' : step + 1);
+      });
+
+      // Назад
+      if (step > 0) {
+        document.getElementById('qBack').addEventListener('click', function() {
+          transit(step - 1);
+        });
+      }
+    }
+
+    /* ─── РЕНДЕР РЕЗУЛЬТАТА ─── */
+    function renderResult() {
+      $prog.style.display = 'none';
+      var p = calcPrice(answers);
+
+      $body.innerHTML =
+        '<div class="quiz-result">' +
+          '<div class="quiz-result__box">' +
+            '<div class="quiz-result__shield">' +
+              svg('<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>') +
+            '</div>' +
+            '<div>' +
+              '<div class="quiz-result__lbl">Предварительная стоимость</div>' +
+              '<div class="quiz-result__price">' + fmt(p.min) + ' &mdash; ' + fmt(p.max) + '</div>' +
+              '<div class="quiz-result__note">Точная сумма уточняется после бесплатного выезда специалиста</div>' +
+            '</div>' +
+          '</div>' +
+          '<p class="quiz-result__sub">Оставьте контакты — менеджер перезвонит в течение часа и подтвердит расчёт</p>' +
+          '<form class="quiz-form" id="quizForm">' +
+            '<div class="quiz-form__row">' +
+              '<div class="form-field"><label>Ваше имя</label><input type="text" placeholder="Иванов Иван" required></div>' +
+              '<div class="form-field"><label>Телефон</label><input type="tel" id="qPhone" placeholder="+7 (___) ___-__-__" required></div>' +
+            '</div>' +
+            '<button type="submit" class="btn btn-orange quiz-submit">Получить точный расчёт</button>' +
+          '</form>' +
+          '<button class="quiz-restart" id="qRestart" type="button">Рассчитать заново</button>' +
+        '</div>';
+
+      // Маска телефона
+      var ph = document.getElementById('qPhone');
+      if (ph) {
+        ph.addEventListener('input', function(e) {
+          var v = e.target.value.replace(/\D/g, '');
+          if (v[0] === '7' || v[0] === '8') v = v.slice(1);
+          var f = '+7';
+          if (v.length > 0) f += ' (' + v.slice(0, 3);
+          if (v.length >= 3) f += ') ' + v.slice(3, 6);
+          if (v.length >= 6) f += '-' + v.slice(6, 8);
+          if (v.length >= 8) f += '-' + v.slice(8, 10);
+          e.target.value = f;
+        });
+      }
+
+      // Отправка
+      document.getElementById('quizForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var btn = e.target.querySelector('.quiz-submit');
+        btn.textContent = 'Заявка отправлена!';
+        btn.style.background = '#2a7a2a';
+        setTimeout(function() {
+          btn.textContent = 'Получить точный расчёт';
+          btn.style.background = '';
+          e.target.reset();
+        }, 3000);
+      });
+
+      // Заново
+      document.getElementById('qRestart').addEventListener('click', function() {
+        step = 0; answers = [];
+        $prog.style.display = '';
+        transit(0);
+      });
+    }
+
+    /* ─── АНИМИРОВАННЫЙ ПЕРЕХОД ─── */
+    function transit(target) {
+      var forward = target === 'result' || target > step;
+      var outX = (forward ? -1 : 1) * 18;
+      var inX  = (forward ?  1 : -1) * 18;
+      $body.style.cssText = 'opacity:0;transform:translateX(' + outX + 'px);transition:opacity .18s ease,transform .18s ease';
+      setTimeout(function() {
+        if (target === 'result') { step = TOTAL; renderResult(); }
+        else { step = target; render(); }
+        $body.style.cssText = 'opacity:0;transform:translateX(' + inX + 'px);transition:none';
+        requestAnimationFrame(function() {
+          requestAnimationFrame(function() {
+            $body.style.cssText = 'opacity:1;transform:translateX(0);transition:opacity .32s ease,transform .32s ease';
+          });
+        });
+      }, 190);
+    }
+
+    /* ─── СТАРТ ─── */
+    if ($body) render();
+
+  })();
+  </script>
+</body>
+</html>
